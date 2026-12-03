@@ -49,8 +49,8 @@ Lagrangian, `grad L + 2 * lambda * (theta - theta_anchor)`, is fed to Adam, and 
 `lambda` is adjusted after every step from the measured drift. It rises when the parameters move
 beyond the budget, which pulls them back towards the previous solution right after a task
 switch, and it decays once they are back inside, which restores plasticity for the rest of the
-task. The budget can be calibrated automatically from the first task (`drift_budget_sq: auto`);
-the Table 1 configurations fix it to the values listed below.
+task. The budget can be calibrated automatically from the first task (`drift_budget_sq: auto`).
+Table 1 configurations fix it to the values listed below.
 
 <p align="center">
   <img src="assets/drift_control_dynamics.png" alt="STABLE drift-control dynamics after task switches on ImageNet-R">
